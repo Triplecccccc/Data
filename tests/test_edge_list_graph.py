@@ -1,5 +1,5 @@
 import pytest
-from data_structures.edge_list_graph import EdgeListGraph
+from ds.edge_list_graph import EdgeListGraph
 
 
 def test_empty():
